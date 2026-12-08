@@ -1,0 +1,15 @@
+[project]
+name = "adaptive-traffic-simulation"
+version = "1.0.0"
+description = "Adaptive Traffic Flow Modeling and Simulation System for Urban Intersections"
+requires-python = ">=3.10"
+dependencies = [
+    "simpy>=4.1",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "pandas>=2.2",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

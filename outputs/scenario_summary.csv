@@ -1,0 +1,6 @@
+Scenario,Control Mode,Arrivals,Processed,Blocked,Avg Waiting Time (s),Max Waiting Time (s),Avg Queue Length (veh),Max Queue Length (veh),Throughput (veh/min),Traffic Density (veh/km),Avg Speed (km/h),Congestion Level
+Scenario 1: Low Traffic,Fixed,164,163,0,13.59,38.73,3.84,12,16.3,1.92,49.2,Low
+Scenario 2: Medium Traffic,Fixed,369,362,0,14.49,38.6,9.19,21,36.2,4.59,48.09,Low
+Scenario 3: High Traffic,Fixed,709,688,0,16.95,40.17,20.55,37,68.8,10.28,45.72,Moderate
+Scenario 4: Fixed Traffic Lights,Fixed,481,456,0,16.09,40.32,13.2,36,45.6,6.6,47.25,Moderate
+Scenario 5: Adaptive Traffic Lights,Adaptive,481,474,0,8.23,28.4,6.92,21,47.4,3.46,48.56,Low
